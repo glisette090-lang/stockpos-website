@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A192F">
+  <meta name="description" content="Política de privacidad y solicitud de eliminación de datos de StockPOS.">
+  <title>Privacidad y eliminación de datos | StockPOS</title>
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #0A192F;
+      --green: #10B981;
+      --ink: #1E293B;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --page: #F8FAFC;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 16px/1.7 "Segoe UI", Arial, sans-serif;
+    }
+
+    a { color: inherit; }
+
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .topbar-inner, main, footer {
+      width: min(760px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .topbar-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .brand span { color: var(--green); }
+
+    .back-link {
+      color: #fff;
+      font-size: .9rem;
+      text-decoration: none;
+    }
+
+    .back-link:hover, .contact-link:hover { text-decoration: underline; }
+
+    main { padding: 48px 0 56px; }
+
+    .intro, .policy-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, .04);
+    }
+
+    .intro {
+      margin-bottom: 20px;
+      padding: 30px;
+      border-top: 4px solid var(--green);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #047857;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      line-height: 1.2;
+    }
+
+    .intro p { margin: 0; color: var(--muted); }
+
+    .policy-card { padding: 28px 30px; }
+
+    .policy-section + .policy-section {
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 1.15rem;
+    }
+
+    .policy-section p { margin: 0; }
+
+    .data-list {
+      margin: 10px 0 0;
+      padding-left: 22px;
+    }
+
+    .data-list li + li { margin-top: 5px; }
+
+    .contact-box {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #ECFDF5;
+    }
+
+    .contact-link {
+      color: #047857;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 0 0 28px;
+      color: var(--muted);
+      font-size: .85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .topbar-inner { min-height: 64px; }
+      .back-link { font-size: .82rem; }
+      main { padding: 28px 0 36px; }
+      .intro, .policy-card { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html#inicio">Stock<span>POS</span></a>
+      <a class="back-link" href="index.html#inicio"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Volver al sitio</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">StockPOS · Proyecto stockpos-71898</p>
+      <h1 id="page-title">Privacidad y eliminación de datos</h1>
+      <p>Esta página describe qué datos se guardan para usar StockPOS, para qué se utilizan y cómo solicitar su eliminación.</p>
+    </section>
+
+    <article class="policy-card">
+      <section class="policy-section">
+        <h2>Datos que se guardan</h2>
+        <p>Al iniciar sesión y utilizar StockPOS, se guardan:</p>
+        <ul class="data-list">
+          <li>Tu correo electrónico, nombre y datos básicos de perfil en la colección <code>users</code> de Firestore.</li>
+          <li>Los datos de inventario y ventas asociados a tu cuenta.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>Uso de los datos</h2>
+        <p>Estos datos se utilizan para autenticar a los usuarios y para que las funciones de StockPOS operen con la información de la cuenta correspondiente.</p>
+      </section>
+
+      <section class="policy-section">
+        <h2>Solicitar eliminación de cuenta o datos</h2>
+        <p>Para solicitar la eliminación de tu cuenta o de los datos asociados, escríbenos desde el correo vinculado a tu cuenta e indica qué deseas eliminar. Te contactaremos para atender la solicitud.</p>
+        <div class="contact-box">
+          Contacto:
+          <a class="contact-link" href="mailto:stockpos.app@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20StockPOS">stockpos.app@gmail.com</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>StockPOS · Política de privacidad y eliminación de datos</footer>
+</body>
+</html>
